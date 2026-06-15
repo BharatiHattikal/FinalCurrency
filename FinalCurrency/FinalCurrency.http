@@ -1,0 +1,6 @@
+@FinalCurrency_HostAddress = http://localhost:5283
+
+GET {{FinalCurrency_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
